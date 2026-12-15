@@ -1,0 +1,49 @@
+{
+  "name": "@johorion/magpie-deveco",
+  "version": "0.1.0",
+  "description": "华为 DevEco Code（CodeGenie）的 magpie 供应商：华为账号浏览器登录或 JWT 导入，动态模型目录、DevEco 网关协议兼容修正、纯文本模型收图自动转视觉、积分与额度显示。",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./server": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "normalize.mjs",
+    "registry-entry.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Johorion/magpie-deveco.git"
+  },
+  "homepage": "https://github.com/Johorion/magpie-deveco#readme",
+  "bugs": {
+    "url": "https://github.com/Johorion/magpie-deveco/issues"
+  },
+  "author": "Johorion",
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "deveco",
+    "huawei",
+    "codegenie"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "magpie": {
+    "name": "华为 DevEco Code",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICAgIDxwYXRoIGQ9Ik0zMi4wODQ1IDcuOTQwMjVWNEgyNC4wMjAzVjcuOTg5NkgxNi4wMjlWNEg3LjkxNTUzVjcuOTQwMjVINFYzNkgxNi4wMDQ0VjMyLjAwNDVDMTYuMDA1OCAzMC45NDU3IDE2LjQyNzQgMjkuOTMwOCAxNy4xNzY2IDI5LjE4MjZDMTcuOTI1OCAyOC40MzQ1IDE4Ljk0MTIgMjguMDE0MyAyMCAyOC4wMTQzQzIxLjA1ODggMjguMDE0MyAyMi4wNzQzIDI4LjQzNDUgMjIuODIzNCAyOS4xODI2QzIzLjU3MjYgMjkuOTMwOCAyMy45OTQyIDMwLjk0NTcgMjMuOTk1NiAzMi4wMDQ1VjM2SDM2VjcuOTQwMjVIMzIuMDg0NVoiCiAgICAgICAgICBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXIpIi8+CiAgICA8ZGVmcz4KICAgICAgICA8bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MF9saW5lYXIiIHgxPSIyLjk0MTkyIiB5MT0iNC44OTk1NSIgeDI9IjM3Ljc3NzIiIHkyPSIzOS43MzQ1IgogICAgICAgICAgICAgICAgICAgICAgICBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgICAgICAgIDxzdG9wIG9mZnNldD0iMC4xNTkzNyIgc3RvcC1jb2xvcj0iIzNCRUE2MiIvPgogICAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAuNTQwNCIgc3RvcC1jb2xvcj0iIzNDOTlDQyIvPgogICAgICAgICAgICA8c3RvcCBvZmZzZXQ9IjAuOTM3MzkiIHN0b3AtY29sb3I9IiM2QjU3RkYiLz4KICAgICAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPC9kZWZzPgo8L3N2Zz4=",
+    "maxConcurrency": 1,
+    "summary": {
+      "zh": "用华为账号接入 DevEco Code (CodeGenie) 模型：浏览器 OAuth 或 JWT 导入，模型目录实时拉取，DevEco 网关协议修正与积分/额度显示。",
+      "en": "DevEco Code (Huawei CodeGenie) models in magpie: HUAWEI ID browser sign-in or JWT import, live model catalog, gateway protocol fixes, and credit/quota display."
+    }
+  }
+}
